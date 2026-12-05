@@ -11,7 +11,7 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "pangu": "10.4.1"
+    "pangu": "11.0.0"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.4.11",
